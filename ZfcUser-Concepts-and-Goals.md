@@ -57,9 +57,9 @@ In the following two examples, standard database authentication would be used in
 
 > **Scenario 2, Example 0:** (BankOfAmerica.com) User enters username and continues onto next page. If the user has two-factor authentication enabled, an authentication code is generated and sent to the user via SMS. Once the user receives the SMS with the authentication code, they enter the code on the page and continue. If the code matches, the user is presented with the third and final step where they enter their password to complete the authentication process. _Note that this is a bad example, as a malicious users needs only the username of a victim to bombard them with authentication code messages._
 
-And...
-
 > **Scenario 2, Example 1:** (Google.com) User enters username **and** password and continues to next page. If the user has two-factor authentication enabled, an authentication code is generated and sent to the user via SMS. Once the user receives the SMS with the authentication code, they enter the code on the page and continue. If the code matches, the user is successfully authenticated.
+
+> **Scenario 2, Example 2:** [(Google.com)](http://goto.google.com/login) Unauthenticated user is presented simply with a QR code they scan on their smart phone. This takes them to a page where they may complete authentication (enter credentials or authorize access) in a trusted environment. Once authentication is completed on the device, the computer's browser is redirected and the user is successfully authenticated. Google calls this "Google Sesame".
 
 ### Scenario 3: Other authentication strategies
 
