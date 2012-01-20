@@ -39,7 +39,7 @@ For the sake of consistency, such third party authentication adapter modules sho
 
 I have started on two modules which should eventually work to provide such third-party authentication (neither is functional yet as of writing this):
 
-* [ZfcUserSocial](https://github.com/EvanDotPro/ZfcUserSocial) - A multi-provider social authentication adapter for ZfcUser which includes support for most common sites like Google, Facebook, Twitter, Yahoo, AOL, etc. Uses the [HybridAuth](http://hybridauth.sourceforge.net/) PHP library.
+* [EdpUserSocial](https://github.com/EvanDotPro/EdpUserSocial) - A multi-provider social authentication adapter for ZfcUser which includes support for most common sites like Google, Facebook, Twitter, Yahoo, AOL, etc. Uses the [HybridAuth](http://hybridauth.sourceforge.net/) PHP library.
 * [EdpGithub](https://github.com/EvanDotPro/EdpGithub) - Meant to be a generic module for GitHub integration for ZF2 sites using GitHub's v3 API, but will also contain the adapter(s) needed to integrate with ZfcUser's authentication system.
 
 ZfcUser should also allow for third party modules which provide existing standard toolkits and best practices such as:
