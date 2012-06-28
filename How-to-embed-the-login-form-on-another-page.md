@@ -7,3 +7,12 @@ ZfcUser provides a View Helper ([zfcUserLoginWidget](https://github.com/ZF-Commo
 ```
 <?php echo $this->zfcUserLoginWidget(); ?>
 ```
+
+### Note
+The view helper may also return the login form :
+
+```
+$form = $this->zfcUserLoginWidget(array('render' => false));
+```
+
+Will return an object of type [Login](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/Form/Login.php) that can be used to generate a custom login form.
