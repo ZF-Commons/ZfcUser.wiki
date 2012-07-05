@@ -10,3 +10,5 @@ Override the built-in view scripts for pages such as registration and sign-in wi
     * Default post-login landing page: `zfc-user/user/index.phtml`
 
 Refer to each [built-in view script](https://github.com/ZF-Commons/ZfcUser/tree/master/view/zfc-user/user) to see how the form is configured and rendered.
+
+NOTE: Your module must be loaded after ZfcUser or the overriding will not work.  To do this, place your module after ZfcUser in the `modules` key of your application configuration (`config/application.config.php`)
