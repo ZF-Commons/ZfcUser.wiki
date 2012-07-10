@@ -21,7 +21,10 @@ class Module
 {
     public function init($moduleManager)
     {
-        $moduleManager->loadModule('ZfcUser');
+        $e = $manager->getEvent();
+        $manager->setEvent(clone $e);
+        $manager->loadModule('ZfcUser');
+        $manager->setEvent($e);
     }
 }
 ```
