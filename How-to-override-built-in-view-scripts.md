@@ -21,10 +21,9 @@ class Module
 {
     public function init($moduleManager)
     {
-        $e = $moduleManager->getEvent();
-        $moduleManager->setEvent(clone $e);
         $moduleManager->loadModule('ZfcUser');
-        $moduleManager->setEvent($e);
     }
 }
 ```
+
+NOTE: As of Zend Framework RC1 it is no longer needed to clone the `ModuleEvent` in the `init()` method.
