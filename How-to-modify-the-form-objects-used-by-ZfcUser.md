@@ -2,7 +2,7 @@
 Modify the form objects used by ZfcUser for registration and/or login. 
 
 ## Solution
-You can accomplish this by hooking into the `init` event of the form you wish to modify.  The simplest way to do this is pull the static event manager and attach a listener.
+You can accomplish this by hooking into the `init` event of the form you wish to modify.  The simplest way to do this is pull the shared event manager and attach a listener.
 
 ```php
 public function onBootstrap($e)
