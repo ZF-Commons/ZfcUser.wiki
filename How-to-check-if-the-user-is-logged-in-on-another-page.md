@@ -19,5 +19,5 @@ You can also get user's fields, like email:
 The view helper may also return the Authentication Service :
 
 ```
-$form = $this->zfcUserIdentity()->getAuthService();
+<?php $authService = $this->zfcUserIdentity()->getAuthService(); ?>
 ```
