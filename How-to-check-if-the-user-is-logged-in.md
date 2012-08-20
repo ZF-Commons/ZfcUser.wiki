@@ -36,6 +36,6 @@ The view helper may also return the Authentication Service :
 $sm = $app->getServiceManager();
 $auth = $sm->get('zfcuser_auth_service');
 if ($auth->hasIdentity()) {
-echo $auth->getIdentity()->getEmail();
+    echo $auth->getIdentity()->getEmail();
 }
 ```
