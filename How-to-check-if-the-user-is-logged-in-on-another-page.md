@@ -8,6 +8,13 @@ ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/
 <?php echo $this->zfcUserIdentity(); ?>
 ```
 
+### Furthermore
+You can also get user's fields, like email:
+
+```
+<?php echo $this->zfcUserIdentity()->getEmail(); ?>
+```
+
 ### Note
 The view helper may also return the Authentication Service :
 
