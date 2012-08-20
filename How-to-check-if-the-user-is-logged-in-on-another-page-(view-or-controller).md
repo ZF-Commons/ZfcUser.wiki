@@ -16,7 +16,7 @@ You can also get user's fields, like email:
 ```
 
 ### Controller
-You can also return the same value in a controller:
+You can also return the same value inside your custom controller:
 
 ```
 <?php $this->zfcUserAuthentication()->getIdentity(); ?>
