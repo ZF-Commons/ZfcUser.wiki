@@ -30,7 +30,7 @@ The view helper may also return the Authentication Service :
 <?php echo $this->zfcUserAuthentication()->getIdentity(); ?>
 ```
 
-### via Service Manager
+### Service Manager
 
 ```
 $sm = $app->getServiceManager();
