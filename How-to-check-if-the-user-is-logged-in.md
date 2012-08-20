@@ -11,7 +11,7 @@ ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/
 <?php echo $this->zfcUserIdentity(); ?>
 ```
 
-You can also get user's fields, like email:
+You can also get user's fields (if the user is logged in), like email:
 
 ```
 <?php echo $this->zfcUserIdentity()->getEmail(); ?>
@@ -27,7 +27,9 @@ The view helper may also return the Authentication Service :
 ### Controller
 
 ```
-<?php echo $this->zfcUserAuthentication()->getIdentity(); ?>
+if ($this->zfcUserAuthentication()->hasIdentity()) {
+    echo $this->zfcUserAuthentication()->getIdentity()->getEmail();
+}
 ```
 
 ### Service Manager
