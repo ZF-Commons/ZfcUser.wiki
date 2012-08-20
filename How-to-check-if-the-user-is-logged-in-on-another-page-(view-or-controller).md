@@ -15,6 +15,13 @@ You can also get user's fields, like email:
 <?php echo $this->zfcUserIdentity()->getEmail(); ?>
 ```
 
+### Controller
+You can also return the same value in a controller:
+
+```
+<?php $this->zfcUserAuthentication()->getIdentity(); ?>
+```
+
 ### Note
 The view helper may also return the Authentication Service :
 
