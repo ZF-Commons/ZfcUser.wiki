@@ -2,29 +2,39 @@
 Check if the user is logged in (ie: user identity widget)
 
 ## Solution
+There are three ways.
+
+### View
 ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/View/Helper/ZfcUserIdentity.php)) which you can use from any view script in your application.  Just add the following call to the location in your markup where you want the form to be rendered:
 
 ```
 <?php echo $this->zfcUserIdentity(); ?>
 ```
 
-### Furthermore
 You can also get user's fields, like email:
 
 ```
 <?php echo $this->zfcUserIdentity()->getEmail(); ?>
 ```
 
+The view helper may also return the Authentication Service :
+
+```
+<?php $authService = $this->zfcUserIdentity()->getAuthService(); ?>
+```
+
+
 ### Controller
-You can also return the same value inside your custom controller:
 
 ```
 <?php echo $this->zfcUserAuthentication()->getIdentity(); ?>
 ```
 
-### Note
-The view helper may also return the Authentication Service :
+### via Service Manager
 
 ```
-<?php $authService = $this->zfcUserIdentity()->getAuthService(); ?>
+$sm = $app->getServiceManager();
+$auth = $sm->get('zfcuser_auth_service');
+echo $auth->hasIdentity();
+echo $auth->getIdentity()->getEmail();
 ```
