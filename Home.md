@@ -7,4 +7,4 @@ Welcome to the ZfcUser wiki!
 * [[How to perform a custom action when a new user account is created]]
 * [[How to choose which user fields are used during authentication]]
 * [[How to modify the login and/or registration form timeout]]
-* [[How to check if the user is logged in (view or controller)]]
+* [[How to check if the user is logged in]]
