@@ -7,7 +7,7 @@ The user service (`zfcuser_user_service`) provided by ZfcUser triggers an event 
 If you have access to the service locator which ZfcUser has previously loaded it's services into, you can simply pull the user service and attach an event to it's internal event manager. 
 
 ```php
-$zfcServiceEvents = $locator->get('zfcuser_user_service')->events();
+$zfcServiceEvents = $locator->get('zfcuser_user_service')->getEventManager();
 $zfcServiceEvents->attach('createFromForm', function($e) {
     $user = $e->getParam('user');  // User account object
     $form = $e->getParam('form');  // Form object
