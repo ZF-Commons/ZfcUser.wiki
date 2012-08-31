@@ -25,3 +25,6 @@ $em->attach('ZfcUser\Service\User', 'register', function($e) {
     // Perform your custom action here
 });
 ```
+
+## Retrieving the User Id
+If you need to retrieve the `user_id`, just attach to `register.post` and the user entity should have it.
