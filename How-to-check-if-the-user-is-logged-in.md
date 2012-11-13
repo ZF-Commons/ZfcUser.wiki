@@ -46,11 +46,13 @@ if ($this->zfcUserAuthentication()->hasIdentity()) {
 ### Service Manager
 
 ```
+<?php
 $sm = $app->getServiceManager();
 $auth = $sm->get('zfcuser_auth_service');
 if ($auth->hasIdentity()) {
     echo $auth->getIdentity()->getEmail();
 }
+?>
 ```
 
 
