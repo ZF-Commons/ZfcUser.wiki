@@ -9,13 +9,13 @@ ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/
 
 ```
 <!-- Test if the User is connected -->
-<?php IF(!$this->zfcUserIdentity()):?>
+<?php IF(!$this->zfcUserIdentity()): ?>
     <!-- display the login form -->
     <?php echo $this->zfcUserLoginWidget(array('redirect'=>'application')); ?>
-<?php ELSE:?>
+<?php ELSE: ?>
     <!-- display the 'display name' of the user -->
     <?php echo $this->zfcUserIdentity()->getDisplayname(); ?>
-<?php ENDIF?>
+<?php ENDIF ?>
 ```
 
 You can also get user's fields (if the user is logged in), like email:
