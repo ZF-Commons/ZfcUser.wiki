@@ -5,10 +5,17 @@ Check if the user is logged in (ie: user identity widget)
 There are three ways.
 
 ### View
-ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/View/Helper/ZfcUserIdentity.php)) which you can use from any view script in your application.  Just add the following call to the location in your markup where you want the form to be rendered:
+ZfcUser provides a View Helper ([zfcUserIdentity](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/View/Helper/ZfcUserIdentity.php)) which you can use from any view script in your application.
 
 ```
-<?php echo $this->zfcUserIdentity(); ?>
+<!-- Test if the User is connected -->
+<?php IF(!$this->zfcUserIdentity()):?>
+    <!-- display the login form -->
+    <?php echo $this->zfcUserLoginWidget(array('redirect'=>'application')); ?>
+<?php ELSE:?>
+    <!-- display the 'display name' of the user -->
+    <?php echo $this->zfcUserIdentity()->getDisplayname(); ?>
+<?php ENDIF?>
 ```
 
 You can also get user's fields (if the user is logged in), like email:
