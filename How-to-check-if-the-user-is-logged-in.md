@@ -28,7 +28,14 @@ The view helper may also return the Authentication Service :
 
 ```
 if ($this->zfcUserAuthentication()->hasIdentity()) {
+    //get the email of the user
     echo $this->zfcUserAuthentication()->getIdentity()->getEmail();
+    //get the user_id of the user
+    echo $this->zfcUserAuthentication()->getIdentity()->getId();
+    //get the username of the user
+    echo $this->zfcUserAuthentication()->getIdentity()->getUsername();
+    //get the display name of the user
+    echo $this->zfcUserAuthentication()->getIdentity()->getDisplayname();
 }
 ```
 
@@ -41,3 +48,5 @@ if ($auth->hasIdentity()) {
     echo $auth->getIdentity()->getEmail();
 }
 ```
+
+
