@@ -26,7 +26,7 @@ The view helper may also return the Authentication Service :
 
 ### Controller
 
-ZfcUser provides a Controller Plugin ([zfcUserAuthentication](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/Controller/Plugin/zfcUserAuthentication.php)) which you can use from any controller in your application. You can check if the user is connected and get his data:
+ZfcUser provides a Controller Plugin ([zfcUserAuthentication](https://github.com/ZF-Commons/ZfcUser/blob/master/src/ZfcUser/Controller/Plugin/ZfcUserAuthentication.php)) which you can use from any controller in your application. You can check if the user is connected and get his data:
 
 ```
 if ($this->zfcUserAuthentication()->hasIdentity()) {
