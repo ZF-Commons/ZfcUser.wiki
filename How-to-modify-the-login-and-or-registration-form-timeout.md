@@ -50,7 +50,7 @@ Then, in your module config, add the `JsonStrategy`
 
 and, finally, in your view script (assuming jQuery is used)
 
-```
+```js
 function pingLoginForm() {
     setTimeout(function() {
         $.getJSON("<?php echo $this->url('keep-alive-route-name'); ?>", function(data) {
