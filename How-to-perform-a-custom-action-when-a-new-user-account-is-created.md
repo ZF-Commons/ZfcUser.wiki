@@ -7,6 +7,7 @@ The user service (`zfcuser_user_service`) provided by ZfcUser triggers an event 
 If you have access to the service locator which ZfcUser has previously loaded it's services into, you can simply pull the user service and attach an event to it's internal event manager. 
 
 ```php
+<?php
 $zfcServiceEvents = $locator->get('zfcuser_user_service')->getEventManager();
 $zfcServiceEvents->attach('register', function($e) {
     $user = $e->getParam('user');  // User account object
@@ -18,6 +19,7 @@ $zfcServiceEvents->attach('register', function($e) {
 If you can't get access to the user service instance directly, you can use the StaticEventManager to attach an event directly via the class name:
 
 ```php
+<?php
 $em = \Zend\EventManager\StaticEventManager::getInstance();
 $em->attach('ZfcUser\Service\User', 'register', function($e) {
     $user = $e->getParam('user');  // User account object
