@@ -9,7 +9,7 @@ ZfcUser provides a View Helper ([zfcUserLoginWidget](https://github.com/ZF-Commo
 ```
 
 ### Note
-The view helper can also __return__ the login form :
+The view helper can also __return__ the login form:
 
 ```php
 <?php $form = $this->zfcUserLoginWidget(array('render' => false)); ?>
