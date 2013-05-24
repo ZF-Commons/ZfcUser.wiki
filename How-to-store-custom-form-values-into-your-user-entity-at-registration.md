@@ -7,7 +7,8 @@ In your bootstrap event (hopefully in a custom Module for your user entities and
 
 
 
-````
+```php
+<?php
 public function onBootstrap( MVCEvent $e )
 {
     $eventManager = $e->getApplication()->getEventManager();
@@ -25,4 +26,4 @@ public function onBootstrap( MVCEvent $e )
         $user->setFavoriteIceCream( $form->get('favorite_icecream')->getValue() );
     });
 }
-````
+```
