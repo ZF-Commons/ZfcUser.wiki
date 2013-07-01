@@ -1,5 +1,5 @@
 http://DomainName/user/
 
-http://DomainName/user/changeEmail/
+http://DomainName/user/change-email/
 
-http://DomainName/user/changepassword/
+http://DomainName/user/change-password/
