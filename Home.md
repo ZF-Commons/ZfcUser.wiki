@@ -9,3 +9,4 @@ Welcome to the ZfcUser wiki!
 * [[How to choose which user fields are used during authentication]]
 * [[How to modify the login and/or registration form timeout]]
 * [[How to check if the user is logged in]]
+* [[How to change password and email]] (not complete)
