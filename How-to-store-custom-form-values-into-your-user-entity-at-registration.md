@@ -19,7 +19,7 @@ public function onBootstrap( MVCEvent $e )
     $zfcServiceEvents = $e->getApplication()->getServiceManager()->get('zfcuser_user_service')->getEventManager();
 
     // To validate new field
-    $events->attach('ZfcUser\Form\RegisterFilter','init', function($e) {
+    $em->attach('ZfcUser\Form\RegisterFilter','init', function($e) {
         $filter = $e->getTarget();
         $filter->add(array(
             'name'       => 'favorite_icecream',
