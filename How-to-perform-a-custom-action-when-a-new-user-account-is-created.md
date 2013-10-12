@@ -30,3 +30,22 @@ $em->attach('ZfcUser\Service\User', 'register', function($e) {
 
 ## Retrieving the User Id
 If you need to retrieve the `user_id`, just attach to `register.post` and the user entity should have it.
+
+## Example
+
+File: module/Application/Module.php
+```php
+<?php
+class Module
+{
+    public function onBootstrap(MvcEvent $e)
+    {
+        $em = \Zend\EventManager\StaticEventManager::getInstance();
+        $em->attach('ZfcUser\Service\User', 'register', function($e) {
+            $user = $e->getParam('user');  // User account object
+            $form = $e->getParam('form');  // Form object
+            // Perform your custom action here
+        });
+    }
+}
+```
