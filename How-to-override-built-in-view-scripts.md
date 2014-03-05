@@ -8,6 +8,15 @@ Override the built-in view scripts for pages such as registration and sign-in wi
     * User Login page: `zfc-user/user/login.phtml`
     * User Registration page: `zfc-user/user/register.phtml`
     * Default post-login landing page: `zfc-user/user/index.phtml`
+3. Put this into your `module.config.php` file
+
+```php
+'view_manager' => array(
+        'template_path_stack' => array(
+            'zfcuser' => __DIR__ . '/../view',
+        ),
+    ),
+```
 
 Refer to each [built-in view script](https://github.com/ZF-Commons/ZfcUser/tree/master/view/zfc-user/user) to see how the form is configured and rendered.
 
