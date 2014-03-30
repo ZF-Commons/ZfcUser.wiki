@@ -4,7 +4,7 @@ The login/registration form timeout is too small and needs to be extended.
 ## Solution
 To simply extend the login or registration form timeout, create a local configuration file inside the project (ex: `/config/autoload/zfcuser.local.php`) and add the necessary configuration options. For example, to allow the login form to live for 30 minutes before expiring :
 
-```
+```php
 return array(
     'zfcuser' => array(
         'login_form_timeout'        => 1800,
@@ -17,7 +17,7 @@ The registration form's option is `user_form_timeout`.
 
 For very long TTL, instead of setting a very high timeout value, it is also possible to refresh the CSRF field value via Ajax. To do so, create a controller and a route to it. For example, we may want to map `/user/login/keep-alive` to this controller action :
 
-```
+```php
 <?php
 namespace FooModule\Controller
 
@@ -39,7 +39,7 @@ class BarController extends ActionController
 
 Then, in your module config, add the `JsonStrategy`
 
-```
+```php
     'view_manager' => array(
         ...
         'strategies' => array(
@@ -67,7 +67,7 @@ pingLoginForm();
 ### Note
 The Javascript timer timeout value may be set via the zfc-user config by setting the view model the proper value from the controller
 
-```
+```php
 <?php
 $timeout = $this->getServiceLocator()->get('zfcuser_module_options')->getLoginFormTimeout();
 return new ViewModel(array(
