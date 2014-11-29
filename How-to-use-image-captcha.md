@@ -1,6 +1,6 @@
 Copy font file to the font dir and create the images/tmp directory first and/or adjust to your needs:
 
-` 'form_captcha_options' => array(
+    'form_captcha_options' => array(
         'class'   => 'image',
         'options' => array(
                         'font' => __DIR__.'/../../public/fonts/Vera.ttf',
@@ -17,4 +17,3 @@ Copy font file to the font dir and create the images/tmp directory first and/or 
 		        'timeout'    => 300,
         ),
     ),
-`
