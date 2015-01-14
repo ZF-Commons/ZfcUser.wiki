@@ -34,3 +34,5 @@ Automatically terminate a user's session after a specific period of inactivity.
         $manager = $e->getApplication()->getServiceManager()->get('Zend\Session\ManagerInterface');
     }
     ```
+
+Alternatively, you could use an external module such as [`HtSession`](https://github.com/hrevert/HtSession) instead of a manual configuration.
