@@ -4,7 +4,9 @@ Configure the Session Manager to help mitigate session fixation attacks.
 
 ## Solution
 
-If you haven't already done so, add the [session manager factory](http://zf2.readthedocs.org/en/latest/modules/zend.session.config.html#service-manager-factory) to your application via a module config or `config/autoload` file:
+If you haven't already done so, add the [session manager factory](http://zf2.readthedocs.org/en/latest/modules/zend.session.config.html#service-manager-factory) to your application via a module config or `config/autoload` file.
+
+In the same file (or another file if you prefer), add the `session_manager` key and insert the session validators you wish to load.  In this case we'll use both `RemoteAddr` and `HttpUserAgent`:
 
 ```
 return [
