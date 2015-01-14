@@ -11,3 +11,4 @@ Welcome to the ZfcUser wiki!
 * [[How to check if the user is logged in]]
 * [[How to change password and email]] (not complete)
 * [[How to configure a session timeout]]
+* [[How to secure sessions against session fixation attacks]]
