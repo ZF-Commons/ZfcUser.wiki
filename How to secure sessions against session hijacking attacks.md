@@ -1,6 +1,6 @@
 ## Task
 
-Configure the Session Manager to help mitigate session fixation attacks. 
+Configure the Session Manager to help mitigate session hijacking attacks. 
 
 ## Solution
 
