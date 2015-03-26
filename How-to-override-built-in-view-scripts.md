@@ -13,7 +13,7 @@ Override the built-in view scripts for pages such as registration and sign-in wi
 ```php
 'view_manager' => array(
         'template_path_stack' => array(
-            'zfcuser' => __DIR__ . '/../view',
+            'zfc-user' => __DIR__ . '/../view',
         ),
     ),
 ```
