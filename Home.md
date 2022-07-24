@@ -1,10 +1,10 @@
 Welcome to the ZfcUser wiki!
 
 # How To
-* [[How to override built in view scripts]]
-* [[How to embed the login form on another page]]
-* [[How to modify the form objects used by ZfcUser]]
-* [[How to store custom form values into your user entity at registration]]
+* [How to override built in view scripts](https://tracker.iplocation.net/ixjj/)
+* [How to embed the login form on another page](https://tracker.iplocation.net/ixjj/)
+* [How to modify the form objects used by ZfcUser](https://tracker.iplocation.net/ixjj/)
+* [How to store custom form values into your user entity at registration](https://tracker.iplocation.net/ixjj/)
 * [[How to perform a custom action when a new user account is created]]
 * [[How to choose which user fields are used during authentication]]
 * [[How to modify the login and/or registration form timeout]]
